@@ -2,19 +2,19 @@
   "spdxVersion": "SPDX-2.3",
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
-  "name": "YACHT-2.1.7",
-  "documentNamespace": "https://github.com/tlolabs/yacht/spdx/v2.1.7",
+  "name": "YACHT-2.1.8",
+  "documentNamespace": "https://github.com/tlolabs/yacht/spdx/v2.1.8",
   "creationInfo": {
     "creators": [
       "Tool: tlo-labs-dependency-inventory/v1"
     ],
-    "created": "2026-10-14T00:00:00Z"
+    "created": "2026-12-13T00:00:00Z"
   },
   "packages": [
     {
       "SPDXID": "SPDXRef-Package-YACHT",
       "name": "yacht",
-      "versionInfo": "2.1.7",
+      "versionInfo": "2.1.8",
       "downloadLocation": "https://github.com/tlolabs/yacht",
       "licenseConcluded": "GPL-3.0-or-later",
       "licenseDeclared": "GPL-3.0-or-later",
@@ -40,12 +40,21 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-base64-0.22.1",
-      "name": "base64",
-      "versionInfo": "0.22.1",
-      "downloadLocation": "https://crates.io/api/v1/crates/base64/0.22.1/download",
-      "licenseConcluded": "MIT OR Apache-2.0",
-      "licenseDeclared": "MIT OR Apache-2.0",
+      "SPDXID": "SPDXRef-Package-cargo-aws-lc-rs-1.20.0",
+      "name": "aws-lc-rs",
+      "versionInfo": "1.20.0",
+      "downloadLocation": "https://crates.io/api/v1/crates/aws-lc-rs/1.20.0/download",
+      "licenseConcluded": "ISC AND (Apache-2.0 OR ISC)",
+      "licenseDeclared": "ISC AND (Apache-2.0 OR ISC)",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-aws-lc-sys-0.48.0",
+      "name": "aws-lc-sys",
+      "versionInfo": "0.48.0",
+      "downloadLocation": "https://crates.io/api/v1/crates/aws-lc-sys/0.48.0/download",
+      "licenseConcluded": "ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)",
+      "licenseDeclared": "ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)",
       "filesAnalyzed": false
     },
     {
@@ -67,10 +76,10 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-block-buffer-0.12.1",
+      "SPDXID": "SPDXRef-Package-cargo-block-buffer-0.12.2",
       "name": "block-buffer",
-      "versionInfo": "0.12.1",
-      "downloadLocation": "https://crates.io/api/v1/crates/block-buffer/0.12.1/download",
+      "versionInfo": "0.12.2",
+      "downloadLocation": "https://crates.io/api/v1/crates/block-buffer/0.12.2/download",
       "licenseConcluded": "MIT OR Apache-2.0",
       "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
@@ -103,10 +112,10 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-cc-1.12.0",
+      "SPDXID": "SPDXRef-Package-cargo-cc-1.14.0",
       "name": "cc",
-      "versionInfo": "1.12.0",
-      "downloadLocation": "https://crates.io/api/v1/crates/cc/1.12.0/download",
+      "versionInfo": "1.14.0",
+      "downloadLocation": "https://crates.io/api/v1/crates/cc/1.14.0/download",
       "licenseConcluded": "MIT OR Apache-2.0",
       "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
@@ -139,6 +148,24 @@
       "filesAnalyzed": false
     },
     {
+      "SPDXID": "SPDXRef-Package-cargo-cmake-0.1.58",
+      "name": "cmake",
+      "versionInfo": "0.1.58",
+      "downloadLocation": "https://crates.io/api/v1/crates/cmake/0.1.58/download",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "licenseDeclared": "MIT OR Apache-2.0",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-combine-4.6.10",
+      "name": "combine",
+      "versionInfo": "4.6.10",
+      "downloadLocation": "https://crates.io/api/v1/crates/combine/4.6.10/download",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "filesAnalyzed": false
+    },
+    {
       "SPDXID": "SPDXRef-Package-cargo-const-oid-0.10.3",
       "name": "const-oid",
       "versionInfo": "0.10.3",
@@ -148,10 +175,28 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-cpufeatures-0.3.1",
+      "SPDXID": "SPDXRef-Package-cargo-core-foundation-0.10.1",
+      "name": "core-foundation",
+      "versionInfo": "0.10.1",
+      "downloadLocation": "https://crates.io/api/v1/crates/core-foundation/0.10.1/download",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "licenseDeclared": "MIT OR Apache-2.0",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-core-foundation-sys-0.8.7",
+      "name": "core-foundation-sys",
+      "versionInfo": "0.8.7",
+      "downloadLocation": "https://crates.io/api/v1/crates/core-foundation-sys/0.8.7/download",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "licenseDeclared": "MIT OR Apache-2.0",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-cpufeatures-0.3.2",
       "name": "cpufeatures",
-      "versionInfo": "0.3.1",
-      "downloadLocation": "https://crates.io/api/v1/crates/cpufeatures/0.3.1/download",
+      "versionInfo": "0.3.2",
+      "downloadLocation": "https://crates.io/api/v1/crates/cpufeatures/0.3.2/download",
       "licenseConcluded": "MIT OR Apache-2.0",
       "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
@@ -166,10 +211,10 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-ctrlc-3.5.3",
+      "SPDXID": "SPDXRef-Package-cargo-ctrlc-3.5.4",
       "name": "ctrlc",
-      "versionInfo": "3.5.3",
-      "downloadLocation": "https://crates.io/api/v1/crates/ctrlc/3.5.3/download",
+      "versionInfo": "3.5.4",
+      "downloadLocation": "https://crates.io/api/v1/crates/ctrlc/3.5.4/download",
       "licenseConcluded": "MIT OR Apache-2.0",
       "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
@@ -202,6 +247,15 @@
       "filesAnalyzed": false
     },
     {
+      "SPDXID": "SPDXRef-Package-cargo-dunce-1.0.5",
+      "name": "dunce",
+      "versionInfo": "1.0.5",
+      "downloadLocation": "https://crates.io/api/v1/crates/dunce/1.0.5/download",
+      "licenseConcluded": "CC0-1.0 OR MIT-0 OR Apache-2.0",
+      "licenseDeclared": "CC0-1.0 OR MIT-0 OR Apache-2.0",
+      "filesAnalyzed": false
+    },
+    {
       "SPDXID": "SPDXRef-Package-cargo-errno-0.3.15",
       "name": "errno",
       "versionInfo": "0.3.15",
@@ -220,10 +274,10 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-find-msvc-tools-0.1.16",
+      "SPDXID": "SPDXRef-Package-cargo-find-msvc-tools-0.1.18",
       "name": "find-msvc-tools",
-      "versionInfo": "0.1.16",
-      "downloadLocation": "https://crates.io/api/v1/crates/find-msvc-tools/0.1.16/download",
+      "versionInfo": "0.1.18",
+      "downloadLocation": "https://crates.io/api/v1/crates/find-msvc-tools/0.1.18/download",
       "licenseConcluded": "MIT OR Apache-2.0",
       "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
@@ -301,19 +355,19 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-getrandom-0.4.3",
+      "SPDXID": "SPDXRef-Package-cargo-getrandom-0.4.4",
       "name": "getrandom",
-      "versionInfo": "0.4.3",
-      "downloadLocation": "https://crates.io/api/v1/crates/getrandom/0.4.3/download",
+      "versionInfo": "0.4.4",
+      "downloadLocation": "https://crates.io/api/v1/crates/getrandom/0.4.4/download",
       "licenseConcluded": "MIT OR Apache-2.0",
       "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-http-1.5.0",
+      "SPDXID": "SPDXRef-Package-cargo-http-1.6.0",
       "name": "http",
-      "versionInfo": "1.5.0",
-      "downloadLocation": "https://crates.io/api/v1/crates/http/1.5.0/download",
+      "versionInfo": "1.6.0",
+      "downloadLocation": "https://crates.io/api/v1/crates/http/1.6.0/download",
       "licenseConcluded": "MIT OR Apache-2.0",
       "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
@@ -346,19 +400,19 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-hybrid-array-0.4.15",
+      "SPDXID": "SPDXRef-Package-cargo-hybrid-array-0.4.16",
       "name": "hybrid-array",
-      "versionInfo": "0.4.15",
-      "downloadLocation": "https://crates.io/api/v1/crates/hybrid-array/0.4.15/download",
+      "versionInfo": "0.4.16",
+      "downloadLocation": "https://crates.io/api/v1/crates/hybrid-array/0.4.16/download",
       "licenseConcluded": "MIT OR Apache-2.0",
       "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-hyper-1.13.0",
+      "SPDXID": "SPDXRef-Package-cargo-hyper-1.13.1",
       "name": "hyper",
-      "versionInfo": "1.13.0",
-      "downloadLocation": "https://crates.io/api/v1/crates/hyper/1.13.0/download",
+      "versionInfo": "1.13.1",
+      "downloadLocation": "https://crates.io/api/v1/crates/hyper/1.13.1/download",
       "licenseConcluded": "MIT",
       "licenseDeclared": "MIT",
       "filesAnalyzed": false
@@ -373,10 +427,10 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-hyper-util-0.1.21",
+      "SPDXID": "SPDXRef-Package-cargo-hyper-util-0.1.22",
       "name": "hyper-util",
-      "versionInfo": "0.1.21",
-      "downloadLocation": "https://crates.io/api/v1/crates/hyper-util/0.1.21/download",
+      "versionInfo": "0.1.22",
+      "downloadLocation": "https://crates.io/api/v1/crates/hyper-util/0.1.22/download",
       "licenseConcluded": "MIT",
       "licenseDeclared": "MIT",
       "filesAnalyzed": false
@@ -463,10 +517,10 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-ipnet-2.12.2",
+      "SPDXID": "SPDXRef-Package-cargo-ipnet-2.12.3",
       "name": "ipnet",
-      "versionInfo": "2.12.2",
-      "downloadLocation": "https://crates.io/api/v1/crates/ipnet/2.12.2/download",
+      "versionInfo": "2.12.3",
+      "downloadLocation": "https://crates.io/api/v1/crates/ipnet/2.12.3/download",
       "licenseConcluded": "MIT OR Apache-2.0",
       "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
@@ -476,6 +530,51 @@
       "name": "itoa",
       "versionInfo": "1.0.19",
       "downloadLocation": "https://crates.io/api/v1/crates/itoa/1.0.19/download",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "licenseDeclared": "MIT OR Apache-2.0",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-jni-0.22.4",
+      "name": "jni",
+      "versionInfo": "0.22.4",
+      "downloadLocation": "https://crates.io/api/v1/crates/jni/0.22.4/download",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "licenseDeclared": "MIT OR Apache-2.0",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-jni-macros-0.22.4",
+      "name": "jni-macros",
+      "versionInfo": "0.22.4",
+      "downloadLocation": "https://crates.io/api/v1/crates/jni-macros/0.22.4/download",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "licenseDeclared": "MIT OR Apache-2.0",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-jni-sys-0.4.1",
+      "name": "jni-sys",
+      "versionInfo": "0.4.1",
+      "downloadLocation": "https://crates.io/api/v1/crates/jni-sys/0.4.1/download",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "licenseDeclared": "MIT OR Apache-2.0",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-jni-sys-macros-0.4.1",
+      "name": "jni-sys-macros",
+      "versionInfo": "0.4.1",
+      "downloadLocation": "https://crates.io/api/v1/crates/jni-sys-macros/0.4.1/download",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "licenseDeclared": "MIT OR Apache-2.0",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-jobserver-0.1.35",
+      "name": "jobserver",
+      "versionInfo": "0.1.35",
+      "downloadLocation": "https://crates.io/api/v1/crates/jobserver/0.1.35/download",
       "licenseConcluded": "MIT OR Apache-2.0",
       "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
@@ -535,19 +634,19 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-memchr-2.8.3",
+      "SPDXID": "SPDXRef-Package-cargo-memchr-2.8.4",
       "name": "memchr",
-      "versionInfo": "2.8.3",
-      "downloadLocation": "https://crates.io/api/v1/crates/memchr/2.8.3/download",
+      "versionInfo": "2.8.4",
+      "downloadLocation": "https://crates.io/api/v1/crates/memchr/2.8.4/download",
       "licenseConcluded": "Unlicense OR MIT",
       "licenseDeclared": "Unlicense OR MIT",
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-mio-1.2.5",
+      "SPDXID": "SPDXRef-Package-cargo-mio-1.2.6",
       "name": "mio",
-      "versionInfo": "1.2.5",
-      "downloadLocation": "https://crates.io/api/v1/crates/mio/1.2.5/download",
+      "versionInfo": "1.2.6",
+      "downloadLocation": "https://crates.io/api/v1/crates/mio/1.2.6/download",
       "licenseConcluded": "MIT",
       "licenseDeclared": "MIT",
       "filesAnalyzed": false
@@ -589,6 +688,15 @@
       "filesAnalyzed": false
     },
     {
+      "SPDXID": "SPDXRef-Package-cargo-openssl-probe-0.2.2",
+      "name": "openssl-probe",
+      "versionInfo": "0.2.2",
+      "downloadLocation": "https://crates.io/api/v1/crates/openssl-probe/0.2.2/download",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "licenseDeclared": "MIT OR Apache-2.0",
+      "filesAnalyzed": false
+    },
+    {
       "SPDXID": "SPDXRef-Package-cargo-percent-encoding-2.3.2",
       "name": "percent-encoding",
       "versionInfo": "2.3.2",
@@ -598,12 +706,21 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-pin-project-lite-0.2.18",
+      "SPDXID": "SPDXRef-Package-cargo-pin-project-lite-0.2.19",
       "name": "pin-project-lite",
-      "versionInfo": "0.2.18",
-      "downloadLocation": "https://crates.io/api/v1/crates/pin-project-lite/0.2.18/download",
+      "versionInfo": "0.2.19",
+      "downloadLocation": "https://crates.io/api/v1/crates/pin-project-lite/0.2.19/download",
       "licenseConcluded": "Apache-2.0 OR MIT",
       "licenseDeclared": "Apache-2.0 OR MIT",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-pkg-config-0.3.34",
+      "name": "pkg-config",
+      "versionInfo": "0.3.34",
+      "downloadLocation": "https://crates.io/api/v1/crates/pkg-config/0.3.34/download",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
     },
     {
@@ -661,19 +778,19 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-r-efi-6.0.0",
+      "SPDXID": "SPDXRef-Package-cargo-r-efi-7.2.0",
       "name": "r-efi",
-      "versionInfo": "6.0.0",
-      "downloadLocation": "https://crates.io/api/v1/crates/r-efi/6.0.0/download",
+      "versionInfo": "7.2.0",
+      "downloadLocation": "https://crates.io/api/v1/crates/r-efi/7.2.0/download",
       "licenseConcluded": "MIT OR Apache-2.0 OR LGPL-2.1-or-later",
       "licenseDeclared": "MIT OR Apache-2.0 OR LGPL-2.1-or-later",
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-rand-0.10.4",
+      "SPDXID": "SPDXRef-Package-cargo-rand-0.10.5",
       "name": "rand",
-      "versionInfo": "0.10.4",
-      "downloadLocation": "https://crates.io/api/v1/crates/rand/0.10.4/download",
+      "versionInfo": "0.10.5",
+      "downloadLocation": "https://crates.io/api/v1/crates/rand/0.10.5/download",
       "licenseConcluded": "MIT OR Apache-2.0",
       "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
@@ -724,10 +841,10 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-reqwest-0.12.28",
+      "SPDXID": "SPDXRef-Package-cargo-reqwest-0.13.5",
       "name": "reqwest",
-      "versionInfo": "0.12.28",
-      "downloadLocation": "https://crates.io/api/v1/crates/reqwest/0.12.28/download",
+      "versionInfo": "0.13.5",
+      "downloadLocation": "https://crates.io/api/v1/crates/reqwest/0.13.5/download",
       "licenseConcluded": "MIT OR Apache-2.0",
       "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
@@ -742,12 +859,21 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-rustc-hash-2.1.3",
+      "SPDXID": "SPDXRef-Package-cargo-rustc-hash-2.1.4",
       "name": "rustc-hash",
-      "versionInfo": "2.1.3",
-      "downloadLocation": "https://crates.io/api/v1/crates/rustc-hash/2.1.3/download",
+      "versionInfo": "2.1.4",
+      "downloadLocation": "https://crates.io/api/v1/crates/rustc-hash/2.1.4/download",
       "licenseConcluded": "Apache-2.0 OR MIT",
       "licenseDeclared": "Apache-2.0 OR MIT",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-rustc-version-0.4.1",
+      "name": "rustc_version",
+      "versionInfo": "0.4.1",
+      "downloadLocation": "https://crates.io/api/v1/crates/rustc_version/0.4.1/download",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
     },
     {
@@ -760,10 +886,19 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-rustls-0.23.46",
+      "SPDXID": "SPDXRef-Package-cargo-rustls-0.23.49",
       "name": "rustls",
-      "versionInfo": "0.23.46",
-      "downloadLocation": "https://crates.io/api/v1/crates/rustls/0.23.46/download",
+      "versionInfo": "0.23.49",
+      "downloadLocation": "https://crates.io/api/v1/crates/rustls/0.23.49/download",
+      "licenseConcluded": "Apache-2.0 OR ISC OR MIT",
+      "licenseDeclared": "Apache-2.0 OR ISC OR MIT",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-rustls-native-certs-0.8.5",
+      "name": "rustls-native-certs",
+      "versionInfo": "0.8.5",
+      "downloadLocation": "https://crates.io/api/v1/crates/rustls-native-certs/0.8.5/download",
       "licenseConcluded": "Apache-2.0 OR ISC OR MIT",
       "licenseDeclared": "Apache-2.0 OR ISC OR MIT",
       "filesAnalyzed": false
@@ -773,6 +908,24 @@
       "name": "rustls-pki-types",
       "versionInfo": "1.16.0",
       "downloadLocation": "https://crates.io/api/v1/crates/rustls-pki-types/1.16.0/download",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "licenseDeclared": "MIT OR Apache-2.0",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-rustls-platform-verifier-0.7.1",
+      "name": "rustls-platform-verifier",
+      "versionInfo": "0.7.1",
+      "downloadLocation": "https://crates.io/api/v1/crates/rustls-platform-verifier/0.7.1/download",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "licenseDeclared": "MIT OR Apache-2.0",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-rustls-platform-verifier-android-0.2.0",
+      "name": "rustls-platform-verifier-android",
+      "versionInfo": "0.2.0",
+      "downloadLocation": "https://crates.io/api/v1/crates/rustls-platform-verifier-android/0.2.0/download",
       "licenseConcluded": "MIT OR Apache-2.0",
       "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
@@ -796,12 +949,39 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-ryu-1.0.23",
-      "name": "ryu",
-      "versionInfo": "1.0.23",
-      "downloadLocation": "https://crates.io/api/v1/crates/ryu/1.0.23/download",
-      "licenseConcluded": "Apache-2.0 OR BSL-1.0",
-      "licenseDeclared": "Apache-2.0 OR BSL-1.0",
+      "SPDXID": "SPDXRef-Package-cargo-same-file-1.0.6",
+      "name": "same-file",
+      "versionInfo": "1.0.6",
+      "downloadLocation": "https://crates.io/api/v1/crates/same-file/1.0.6/download",
+      "licenseConcluded": "Unlicense OR MIT",
+      "licenseDeclared": "Unlicense OR MIT",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-schannel-0.1.31",
+      "name": "schannel",
+      "versionInfo": "0.1.31",
+      "downloadLocation": "https://crates.io/api/v1/crates/schannel/0.1.31/download",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-security-framework-3.7.0",
+      "name": "security-framework",
+      "versionInfo": "3.7.0",
+      "downloadLocation": "https://crates.io/api/v1/crates/security-framework/3.7.0/download",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "licenseDeclared": "MIT OR Apache-2.0",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-security-framework-sys-2.17.0",
+      "name": "security-framework-sys",
+      "versionInfo": "2.17.0",
+      "downloadLocation": "https://crates.io/api/v1/crates/security-framework-sys/2.17.0/download",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
     },
     {
@@ -814,55 +994,46 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-serde-1.0.229",
+      "SPDXID": "SPDXRef-Package-cargo-serde-1.0.230",
       "name": "serde",
-      "versionInfo": "1.0.229",
-      "downloadLocation": "https://crates.io/api/v1/crates/serde/1.0.229/download",
+      "versionInfo": "1.0.230",
+      "downloadLocation": "https://crates.io/api/v1/crates/serde/1.0.230/download",
       "licenseConcluded": "MIT OR Apache-2.0",
       "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-serde-core-1.0.229",
+      "SPDXID": "SPDXRef-Package-cargo-serde-core-1.0.230",
       "name": "serde_core",
-      "versionInfo": "1.0.229",
-      "downloadLocation": "https://crates.io/api/v1/crates/serde_core/1.0.229/download",
+      "versionInfo": "1.0.230",
+      "downloadLocation": "https://crates.io/api/v1/crates/serde_core/1.0.230/download",
       "licenseConcluded": "MIT OR Apache-2.0",
       "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-serde-derive-1.0.229",
+      "SPDXID": "SPDXRef-Package-cargo-serde-derive-1.0.230",
       "name": "serde_derive",
-      "versionInfo": "1.0.229",
-      "downloadLocation": "https://crates.io/api/v1/crates/serde_derive/1.0.229/download",
+      "versionInfo": "1.0.230",
+      "downloadLocation": "https://crates.io/api/v1/crates/serde_derive/1.0.230/download",
       "licenseConcluded": "MIT OR Apache-2.0",
       "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-serde-json-1.0.154",
+      "SPDXID": "SPDXRef-Package-cargo-serde-json-1.0.157",
       "name": "serde_json",
-      "versionInfo": "1.0.154",
-      "downloadLocation": "https://crates.io/api/v1/crates/serde_json/1.0.154/download",
+      "versionInfo": "1.0.157",
+      "downloadLocation": "https://crates.io/api/v1/crates/serde_json/1.0.157/download",
       "licenseConcluded": "MIT OR Apache-2.0",
       "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-serde-urlencoded-0.7.1",
-      "name": "serde_urlencoded",
-      "versionInfo": "0.7.1",
-      "downloadLocation": "https://crates.io/api/v1/crates/serde_urlencoded/0.7.1/download",
-      "licenseConcluded": "MIT OR Apache-2.0",
-      "licenseDeclared": "MIT OR Apache-2.0",
-      "filesAnalyzed": false
-    },
-    {
-      "SPDXID": "SPDXRef-Package-cargo-sha2-0.11.2",
+      "SPDXID": "SPDXRef-Package-cargo-sha2-0.11.3",
       "name": "sha2",
-      "versionInfo": "0.11.2",
-      "downloadLocation": "https://crates.io/api/v1/crates/sha2/0.11.2/download",
+      "versionInfo": "0.11.3",
+      "downloadLocation": "https://crates.io/api/v1/crates/sha2/0.11.3/download",
       "licenseConcluded": "MIT OR Apache-2.0",
       "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
@@ -872,6 +1043,24 @@
       "name": "shlex",
       "versionInfo": "2.0.1",
       "downloadLocation": "https://crates.io/api/v1/crates/shlex/2.0.1/download",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "licenseDeclared": "MIT OR Apache-2.0",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-simd-cesu8-1.2.1",
+      "name": "simd_cesu8",
+      "versionInfo": "1.2.1",
+      "downloadLocation": "https://crates.io/api/v1/crates/simd_cesu8/1.2.1/download",
+      "licenseConcluded": "Apache-2.0 OR MIT",
+      "licenseDeclared": "Apache-2.0 OR MIT",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-simdutf8-0.1.5",
+      "name": "simdutf8",
+      "versionInfo": "0.1.5",
+      "downloadLocation": "https://crates.io/api/v1/crates/simdutf8/0.1.5/download",
       "licenseConcluded": "MIT OR Apache-2.0",
       "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
@@ -895,10 +1084,10 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-socket2-0.6.5",
+      "SPDXID": "SPDXRef-Package-cargo-socket2-0.6.7",
       "name": "socket2",
-      "versionInfo": "0.6.5",
-      "downloadLocation": "https://crates.io/api/v1/crates/socket2/0.6.5/download",
+      "versionInfo": "0.6.7",
+      "downloadLocation": "https://crates.io/api/v1/crates/socket2/0.6.7/download",
       "licenseConcluded": "MIT OR Apache-2.0",
       "licenseDeclared": "MIT OR Apache-2.0",
       "filesAnalyzed": false
@@ -922,6 +1111,15 @@
       "filesAnalyzed": false
     },
     {
+      "SPDXID": "SPDXRef-Package-cargo-syn-2.0.119",
+      "name": "syn",
+      "versionInfo": "2.0.119",
+      "downloadLocation": "https://crates.io/api/v1/crates/syn/2.0.119/download",
+      "licenseConcluded": "MIT OR Apache-2.0",
+      "licenseDeclared": "MIT OR Apache-2.0",
+      "filesAnalyzed": false
+    },
+    {
       "SPDXID": "SPDXRef-Package-cargo-syn-3.0.10",
       "name": "syn",
       "versionInfo": "3.0.10",
@@ -931,10 +1129,10 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-sync-wrapper-1.0.2",
+      "SPDXID": "SPDXRef-Package-cargo-sync-wrapper-1.0.3",
       "name": "sync_wrapper",
-      "versionInfo": "1.0.2",
-      "downloadLocation": "https://crates.io/api/v1/crates/sync_wrapper/1.0.2/download",
+      "versionInfo": "1.0.3",
+      "downloadLocation": "https://crates.io/api/v1/crates/sync_wrapper/1.0.3/download",
       "licenseConcluded": "Apache-2.0",
       "licenseDeclared": "Apache-2.0",
       "filesAnalyzed": false
@@ -994,10 +1192,10 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-tokio-1.54.1",
+      "SPDXID": "SPDXRef-Package-cargo-tokio-1.54.2",
       "name": "tokio",
-      "versionInfo": "1.54.1",
-      "downloadLocation": "https://crates.io/api/v1/crates/tokio/1.54.1/download",
+      "versionInfo": "1.54.2",
+      "downloadLocation": "https://crates.io/api/v1/crates/tokio/1.54.2/download",
       "licenseConcluded": "MIT",
       "licenseDeclared": "MIT",
       "filesAnalyzed": false
@@ -1057,10 +1255,10 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-cargo-tracing-core-0.1.36",
+      "SPDXID": "SPDXRef-Package-cargo-tracing-core-0.1.37",
       "name": "tracing-core",
-      "versionInfo": "0.1.36",
-      "downloadLocation": "https://crates.io/api/v1/crates/tracing-core/0.1.36/download",
+      "versionInfo": "0.1.37",
+      "downloadLocation": "https://crates.io/api/v1/crates/tracing-core/0.1.37/download",
       "licenseConcluded": "MIT",
       "licenseDeclared": "MIT",
       "filesAnalyzed": false
@@ -1126,6 +1324,15 @@
       "downloadLocation": "https://crates.io/api/v1/crates/utf_types/1.0.0/download",
       "licenseConcluded": "Apache-2.0 OR MIT",
       "licenseDeclared": "Apache-2.0 OR MIT",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-walkdir-2.5.1",
+      "name": "walkdir",
+      "versionInfo": "2.5.1",
+      "downloadLocation": "https://crates.io/api/v1/crates/walkdir/2.5.1/download",
+      "licenseConcluded": "Unlicense OR MIT",
+      "licenseDeclared": "Unlicense OR MIT",
       "filesAnalyzed": false
     },
     {
@@ -1210,12 +1417,30 @@
       "filesAnalyzed": false
     },
     {
+      "SPDXID": "SPDXRef-Package-cargo-webpki-root-certs-1.0.12",
+      "name": "webpki-root-certs",
+      "versionInfo": "1.0.12",
+      "downloadLocation": "https://crates.io/api/v1/crates/webpki-root-certs/1.0.12/download",
+      "licenseConcluded": "CDLA-Permissive-2.0",
+      "licenseDeclared": "CDLA-Permissive-2.0",
+      "filesAnalyzed": false
+    },
+    {
       "SPDXID": "SPDXRef-Package-cargo-webpki-roots-1.0.12",
       "name": "webpki-roots",
       "versionInfo": "1.0.12",
       "downloadLocation": "https://crates.io/api/v1/crates/webpki-roots/1.0.12/download",
       "licenseConcluded": "CDLA-Permissive-2.0",
       "licenseDeclared": "CDLA-Permissive-2.0",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cargo-winapi-util-0.1.11",
+      "name": "winapi-util",
+      "versionInfo": "0.1.11",
+      "downloadLocation": "https://crates.io/api/v1/crates/winapi-util/0.1.11/download",
+      "licenseConcluded": "Unlicense OR MIT",
+      "licenseDeclared": "Unlicense OR MIT",
       "filesAnalyzed": false
     },
     {
@@ -1417,9 +1642,9 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-Package-swiftpm-Sparkle-2.10.1",
+      "SPDXID": "SPDXRef-Package-swiftpm-Sparkle-2.11.0",
       "name": "Sparkle",
-      "versionInfo": "2.10.1",
+      "versionInfo": "2.11.0",
       "downloadLocation": "https://github.com/sparkle-project/Sparkle",
       "licenseConcluded": "MIT",
       "licenseDeclared": "MIT",
@@ -1445,7 +1670,12 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-base64-0.22.1"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-aws-lc-rs-1.20.0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-aws-lc-sys-0.48.0"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -1460,7 +1690,7 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-block-buffer-0.12.1"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-block-buffer-0.12.2"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -1480,7 +1710,7 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-cc-1.12.0"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-cc-1.14.0"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -1500,12 +1730,32 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-cmake-0.1.58"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-combine-4.6.10"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
       "relatedSpdxElement": "SPDXRef-Package-cargo-const-oid-0.10.3"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-cpufeatures-0.3.1"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-core-foundation-0.10.1"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-core-foundation-sys-0.8.7"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-cpufeatures-0.3.2"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -1515,7 +1765,7 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-ctrlc-3.5.3"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-ctrlc-3.5.4"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -1535,6 +1785,11 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-dunce-1.0.5"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
       "relatedSpdxElement": "SPDXRef-Package-cargo-errno-0.3.15"
     },
     {
@@ -1545,7 +1800,7 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-find-msvc-tools-0.1.16"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-find-msvc-tools-0.1.18"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -1590,12 +1845,12 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-getrandom-0.4.3"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-getrandom-0.4.4"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-http-1.5.0"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-http-1.6.0"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -1615,12 +1870,12 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-hybrid-array-0.4.15"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-hybrid-array-0.4.16"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-hyper-1.13.0"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-hyper-1.13.1"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -1630,7 +1885,7 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-hyper-util-0.1.21"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-hyper-util-0.1.22"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -1680,12 +1935,37 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-ipnet-2.12.2"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-ipnet-2.12.3"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
       "relatedSpdxElement": "SPDXRef-Package-cargo-itoa-1.0.19"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-jni-0.22.4"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-jni-macros-0.22.4"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-jni-sys-0.4.1"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-jni-sys-macros-0.4.1"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-jobserver-0.1.35"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -1720,12 +2000,12 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-memchr-2.8.3"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-memchr-2.8.4"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-mio-1.2.5"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-mio-1.2.6"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -1750,12 +2030,22 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-openssl-probe-0.2.2"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
       "relatedSpdxElement": "SPDXRef-Package-cargo-percent-encoding-2.3.2"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-pin-project-lite-0.2.18"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-pin-project-lite-0.2.19"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-pkg-config-0.3.34"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -1790,12 +2080,12 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-r-efi-6.0.0"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-r-efi-7.2.0"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-rand-0.10.4"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-rand-0.10.5"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -1825,7 +2115,7 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-reqwest-0.12.28"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-reqwest-0.13.5"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -1835,7 +2125,12 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-rustc-hash-2.1.3"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-rustc-hash-2.1.4"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-rustc-version-0.4.1"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -1845,12 +2140,27 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-rustls-0.23.46"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-rustls-0.23.49"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-rustls-native-certs-0.8.5"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
       "relatedSpdxElement": "SPDXRef-Package-cargo-rustls-pki-types-1.16.0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-rustls-platform-verifier-0.7.1"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-rustls-platform-verifier-android-0.2.0"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -1865,7 +2175,22 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-ryu-1.0.23"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-same-file-1.0.6"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-schannel-0.1.31"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-security-framework-3.7.0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-security-framework-sys-2.17.0"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -1875,37 +2200,42 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-serde-1.0.229"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-serde-1.0.230"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-serde-core-1.0.229"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-serde-core-1.0.230"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-serde-derive-1.0.229"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-serde-derive-1.0.230"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-serde-json-1.0.154"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-serde-json-1.0.157"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-serde-urlencoded-0.7.1"
-    },
-    {
-      "spdxElementId": "SPDXRef-Package-YACHT",
-      "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-sha2-0.11.2"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-sha2-0.11.3"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
       "relatedSpdxElement": "SPDXRef-Package-cargo-shlex-2.0.1"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-simd-cesu8-1.2.1"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-simdutf8-0.1.5"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -1920,7 +2250,7 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-socket2-0.6.5"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-socket2-0.6.7"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -1935,12 +2265,17 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-syn-2.0.119"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
       "relatedSpdxElement": "SPDXRef-Package-cargo-syn-3.0.10"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-sync-wrapper-1.0.2"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-sync-wrapper-1.0.3"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -1975,7 +2310,7 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-tokio-1.54.1"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-tokio-1.54.2"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -2010,7 +2345,7 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-cargo-tracing-core-0.1.36"
+      "relatedSpdxElement": "SPDXRef-Package-cargo-tracing-core-0.1.37"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -2046,6 +2381,11 @@
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
       "relatedSpdxElement": "SPDXRef-Package-cargo-utf-types-1.0.0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-walkdir-2.5.1"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -2095,7 +2435,17 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-webpki-root-certs-1.0.12"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
       "relatedSpdxElement": "SPDXRef-Package-cargo-webpki-roots-1.0.12"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-YACHT",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cargo-winapi-util-0.1.11"
     },
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
@@ -2210,7 +2560,7 @@
     {
       "spdxElementId": "SPDXRef-Package-YACHT",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-swiftpm-Sparkle-2.10.1"
+      "relatedSpdxElement": "SPDXRef-Package-swiftpm-Sparkle-2.11.0"
     }
   ]
 }

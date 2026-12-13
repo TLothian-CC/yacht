@@ -4,6 +4,20 @@ All notable changes are recorded here. Earlier releases remain in Git history.
 
 ## [Unreleased]
 
+## [2.1.8] — 2026-12-13
+
+### Changed
+
+- Update Rust to 1.100.1, refresh Cargo dependencies and use reqwest 0.13 with AWS-LC and the existing WebPKI certificate roots.
+- Update Sparkle to 2.11.0. Require the bundle identifier in signed feeds and reject installer packages and key rotation before extraction.
+- Update the native build tools and Windows Qt to 6.12.1. Preserve the Friday schedule and per-platform publication checks.
+- Add a Privacy Policy link to the Mac Help menu and classify YACHT as a utility.
+
+### Fixed
+
+- Record the Qt version detected during each build in the package notices.
+- Stop dependency inventory generation if Cargo cannot read locked license metadata.
+
 ## [2.1.7] — 2026-12-08
 
 ### Changed

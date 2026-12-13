@@ -11,6 +11,8 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+from build_update_metadata import check_appcast_identity
+
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("verify_macos_update", ROOT / "script/verify_macos_update.py")
 verifier = importlib.util.module_from_spec(spec)
@@ -36,13 +38,27 @@ class ProductionContractTests(unittest.TestCase):
 
 
 class MacPackageTests(unittest.TestCase):
+    def test_feed_requires_one_matching_bundle_identifier(self):
+        feed = self.app.parent / "appcast.xml"
+        identifier = self.trust["application_id"]
+        for ids in ([identifier], [], ["com.example.other"], [identifier, "com.example.other"]):
+            with self.subTest(ids=ids):
+                elements = "".join(f"<sparkle:bundleIdentifier>{i}</sparkle:bundleIdentifier>" for i in ids)
+                feed.write_text('<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">'
+                                f'<channel>{elements}</channel></rss>')
+                if ids == [identifier]:
+                    check_appcast_identity(feed, identifier)
+                else:
+                    with self.assertRaises(SystemExit):
+                        check_appcast_identity(feed, identifier)
+
     def setUp(self):
         self.temporary = tempfile.TemporaryDirectory()
         self.addCleanup(self.temporary.cleanup)
         self.app = Path(self.temporary.name) / "YACHT.app"
         (self.app / "Contents/Frameworks/Sparkle.framework").mkdir(parents=True)
         self.trust = dict(application_id="com.tlolabs.yacht", repository="tlolabs/yacht", sparkle_public_key="fixture-public-key", macos_team_id="VR64M92P2M")
-        self.info = dict(CFBundleIdentifier=self.trust["application_id"], CFBundleVersion="2.2.0", CFBundleShortVersionString="2.2.0", CFBundleExecutable="YachtApp", SUPublicEDKey=self.trust["sparkle_public_key"], SURequireSignedFeed=True, SUVerifyUpdateBeforeExtraction=True, SUSignedFeedFailureExpirationInterval=0, SUFeedURL="https://github.com/tlolabs/yacht/releases/latest/download/appcast-macos-arm64.xml")
+        self.info = dict(CFBundleIdentifier=self.trust["application_id"], CFBundleVersion="2.2.0", CFBundleShortVersionString="2.2.0", CFBundleExecutable="YachtApp", SUPublicEDKey=self.trust["sparkle_public_key"], SURequireSignedFeed=True, SUVerifyUpdateBeforeExtraction=True, SURequireFeedBundleIdentifier=True, SUAllowsPackageUpdates=False, SUAllowsKeyRotationBeforeExtraction=False, SUSignedFeedFailureExpirationInterval=0, SUFeedURL="https://github.com/tlolabs/yacht/releases/latest/download/appcast-macos-arm64.xml")
         self.signature = "TeamIdentifier=VR64M92P2M\nCodeDirectory v=20500 flags=0x10000(runtime)\n"
         self.arch = "arm64"
         self.fail_tool = None
@@ -90,6 +106,17 @@ class MacPackageTests(unittest.TestCase):
             self.info[field] = value
             with self.assertRaises(ValueError): self.verify()
             self.info[field] = previous
+
+    def test_sparkle_policy_must_be_explicit(self):
+        for field in ("SURequireFeedBundleIdentifier", "SUAllowsPackageUpdates", "SUAllowsKeyRotationBeforeExtraction"):
+            with self.subTest(field=field):
+                previous = self.info.pop(field)
+                with self.assertRaises(ValueError):
+                    self.verify()
+                self.info[field] = not previous
+                with self.assertRaises(ValueError):
+                    self.verify()
+                self.info[field] = previous
 
     def test_wrong_architecture_and_missing_runtime(self):
         self.arch = "x86_64"

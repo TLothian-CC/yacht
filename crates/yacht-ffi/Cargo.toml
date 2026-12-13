@@ -3,8 +3,8 @@ name = "yacht-ffi"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+repository.workspace = true
 authors.workspace = true
-homepage.workspace = true
 description.workspace = true
 [lib]
 crate-type = ["cdylib", "staticlib", "rlib"]

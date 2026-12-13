@@ -52,7 +52,7 @@ ffi_link="$(otool -L "$app/Contents/MacOS/YachtApp" | awk '/libyacht_ffi[.]dylib
 [[ -n "$ffi_link" ]] || { echo 'Internal binary is missing the Rust FFI dependency' >&2; exit 1; }
 install_name_tool -change "$ffi_link" '@executable_path/libyacht_ffi.dylib' "$app/Contents/MacOS/YachtApp"
 
-python3 script/collect_qt_notices.py "$app/Contents/MacOS" --rid osx-arm64
+python3 script/collect_qt_notices.py "$app/Contents/MacOS" --rid osx-arm64 --qt-version-file build/qt-internal/qt-version.txt
 mv "$app/Contents/MacOS/ThirdPartyLicenses" "$app/Contents/Resources/"
 python3 script/check_qt_contract.py --bundle "$app"
 # Ad-hoc signing is only for locally loading ARM64 executable code, never distribution trust.

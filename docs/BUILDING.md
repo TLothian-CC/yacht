@@ -26,7 +26,7 @@ do not depend on Python. Cargo.lock is committed; do not regenerate it in releas
 
 ## macOS
 
-macOS 14+, Swift 6 and Rust. CI uses Xcode 26.6 on ARM64 and 26.3 on Intel. The run/build script selects
+macOS 14+, Swift 6 and Rust. Local builds use Xcode 27.2. The run/build script selects
 `/Applications/Xcode.app/Contents/Developer` unless DEVELOPER_DIR is set. It does not
 change machine-wide xcode-select. Rust is linked statically, so the shipped app
 requires no separate Rust installation/library.
@@ -50,8 +50,8 @@ need `build_rust_macos.sh` first. Do not run simultaneous builds that replace th
 same `target/swift` archive. Packaging builds one Rust and Swift architecture per
 invocation. `--arch arm64` targets Apple Silicon; `--arch x64` targets Intel.
 Omitting `--arch` selects the host architecture. Cross-building is available with
-the matching Rust target installed, but CI tests each architecture on its own native
-runner (`macos-26` with Xcode 26.6 and `macos-15-intel` with Xcode 26.3). Use `arch=x86_64` for Intel XCTest runs.
+the matching Rust target installed. The weekly workflow does not run macOS tests.
+Use `arch=x86_64` for Intel XCTest runs.
 
 Outputs per `<arch>` (`arm64` or `x64`): `dist/macos-<arch>/YACHT.app`,
 `dist/macos-<arch>/yacht`, `release/YACHT-macos-<arch>.zip`,
@@ -80,7 +80,7 @@ Hosted macOS CI remains disabled under the weekly smoke policy; this command is 
 ## Windows
 
 Windows 10 1809+, Visual Studio 2022 Build Tools with Windows SDK/C++ desktop tools,
-CMake 3.16+, Qt 6.4+ (Widgets, Gui, Core, Network), Rust MSVC toolchain and Inno Setup 6.
+CMake 3.22+, Qt 6.4+ (Widgets, Gui, Core, Network), Rust MSVC toolchain and Inno Setup 6.
 The UI is shared Qt 6 Widgets; `QTextBrowser` powers the preview.
 The Windows Cargo targets statically link the compiler C runtime. Qt plugins may
 import MSVC runtime DLLs, so packaging includes those DLLs and rejects any missing
@@ -116,7 +116,7 @@ in the script.
 
 ## Linux
 
-Ubuntu 24.04 x64/ARM64 baseline (glibc 2.39), CMake 3.16+, Qt 6 development libraries
+Ubuntu 24.04 x64/ARM64 baseline (glibc 2.39), CMake 3.22+, Qt 6 development libraries
 (`qt6-base-dev`), and standard ICU, Fontconfig, and X11 libraries.
 `xdg-utils` supplies file-manager and browser integration. The .deb declares
 runtime dependencies; Python is only needed for build/test tooling.

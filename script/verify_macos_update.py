@@ -29,6 +29,9 @@ def verify_bundle(app, trust, version, arch):
     require(info["CFBundleShortVersionString"] == info["CFBundleVersion"] == version, "Packaged version mismatch")
     require(info["SUPublicEDKey"] == trust["sparkle_public_key"], "Sparkle key mismatch")
     require(info["SURequireSignedFeed"] is True and info["SUVerifyUpdateBeforeExtraction"] is True, "Signature verification must be enabled")
+    require(info.get("SURequireFeedBundleIdentifier") is True, "Feed must identify the application")
+    require(info.get("SUAllowsPackageUpdates") is False, "Installer package updates are prohibited")
+    require(info.get("SUAllowsKeyRotationBeforeExtraction") is False, "Pre-extraction key rotation is prohibited")
     require(info["SUSignedFeedFailureExpirationInterval"] == 0, "Signed-feed expiry fallback is prohibited")
     require(info["SUFeedURL"] == f'https://github.com/{trust["repository"]}/releases/latest/download/appcast-macos-{arch}.xml', "Feed mismatch")
     # Verify Apple Developer ID certificate class, bundle ID and the exact team;

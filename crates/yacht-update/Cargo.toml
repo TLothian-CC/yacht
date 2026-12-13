@@ -3,7 +3,8 @@ name = "yacht-update"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+repository.workspace = true
 
 [dependencies]
 tlo-updater = { path = "../../updater" }
-serde_json = "1.0"
+serde_json.workspace = true

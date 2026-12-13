@@ -8,19 +8,19 @@ No paid services or runtime network APIs are required for conversion.
 
 | Dependency | Purpose | Version source / update | Platform limits |
 |---|---|---|---|
-| Rust toolchain | Core, CLI, C ABI compiler | 1.98.1, rust-toolchain.toml; explicit compiler updates | Native targets in CI |
+| Rust toolchain | Core, CLI, C ABI compiler | 1.100.1, pinned in rust-toolchain.toml | Native targets in CI |
 | serde / serde_json | Portable style/preset/settings and ABI JSON | workspace Cargo.toml, exact Cargo.lock; Dependabot weekly | Shared across all platforms |
 | regex | Bounded safe CSS/font validation | Cargo.toml + Cargo.lock; Dependabot | Rust regex, no backtracking engine |
 | tempfile | Adjacent staging and atomic no-clobber publication | Cargo.toml + Cargo.lock; Dependabot | Native file-system atomic semantics |
 | thiserror | Structured core errors | Cargo.toml + Cargo.lock; Dependabot | Core only |
 | ctrlc | CLI cooperative cancellation | yacht-cli/Cargo.toml + Cargo.lock; Dependabot | SIGINT/Windows console events |
-| Swift / SwiftUI / AppKit / WebKit | macOS presentation, OS integration, HTML preview | Xcode 26.6 ARM64 / 26.3 Intel in CI; Swift tools 6.0; OS frameworks | macOS 14+, Intel/Apple Silicon |
+| Swift / SwiftUI / AppKit / WebKit | macOS presentation, OS integration, HTML preview | Local Xcode 27.2, Swift tools 6.0 minimum, OS frameworks | macOS 14+, Intel/Apple Silicon |
 | MSVC compiler C runtime | Statically linked into Windows Rust binaries; Qt plugin runtime DLLs bundled with Windows packages; no separate VC runtime installation | Hosted Windows MSVC redistributable directory; rebuild to service runtime fixes | Microsoft redistribution terms retained |
-| Qt 6 Widgets | Shared presentation and HTML preview | Qt 6.4+, LGPL-3.0 / GPL-3.0 | Windows, Linux, and internal Mac ARM64 |
-| CMake | Build configuration for shared Qt layer | CMake 3.16+ | Windows, Linux, and internal Mac ARM64 |
-| Python 3 | Build/test tooling only | Standard library | Not a shipped GUI dependency |
-| Sparkle 2.10.1 | macOS update UI and authenticated installer | Exact SwiftPM requirement and Xcode Package.resolved | Native signed feeds/archives required |
-| ring / sha2 / semver / reqwest / rustls / base64 | Shared update authentication, comparison and HTTPS | updater/Cargo.toml + Cargo.lock | No application-core dependency |
+| Qt 6 Widgets | Shared presentation and HTML preview | Qt 6.12.1 on Windows, distribution Qt 6.4+ on Linux, LGPL-3.0 / GPL-3.0 | Windows, Linux, and internal Mac ARM64 |
+| CMake | Build configuration for shared Qt layer | CMake 3.22+ | Windows, Linux, and internal Mac ARM64 |
+| Python 3 | Build/test tooling only | Python 3.15 on Linux and 3.14 on Windows for Qt installer wheel support | Not a shipped GUI dependency |
+| Sparkle 2.11.0 | macOS update UI and authenticated installer | Exact SwiftPM requirement and Xcode Package.resolved | Native signed feeds/archives required |
+| ring / sha2 / semver / reqwest / rustls / AWS-LC / base64 | Shared update authentication, comparison and HTTPS | updater/Cargo.toml + Cargo.lock | No application-core dependency |
 | Inno Setup 6 | Per-user Windows installer | CI runner / choco fallback; installer source tracked | Windows packaging only |
 | dpkg-deb / tar / GnuPG | Linux packages/checksums/optional signatures | distribution toolchain | GPG key optional, never committed |
 | librsvg / ImageMagick / iconutil | Regenerate committed SVG-derived native icons | Local developer tools; `script/generate_icons.sh` | macOS artwork regeneration only; not required to build or run |

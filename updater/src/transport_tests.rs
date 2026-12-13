@@ -72,13 +72,21 @@ fn fixture() -> (Policy, Vec<u8>) {
 }
 fn local_client() -> Client {
     Client {
-        http: reqwest::blocking::Client::builder()
+        http: http_builder()
+            .unwrap()
             .no_proxy()
             .timeout(Duration::from_secs(3))
             .build()
             .unwrap(),
     }
 }
+#[test]
+fn production_client_rejects_plain_http_before_connecting() {
+    let client = Client::new().unwrap();
+    let error = client.http.get("http://127.0.0.1:1/").send().unwrap_err();
+    assert!(error.is_builder(), "unexpected error: {error}");
+}
+
 #[test]
 fn mock_release_discovery_authentication_and_download() {
     let (p, bytes) = fixture();

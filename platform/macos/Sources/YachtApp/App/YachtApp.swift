@@ -49,6 +49,7 @@ struct YachtApp: App {
             }
             CommandGroup(replacing: .help) {
                 Link("YACHT User Guide", destination: URL(string: "https://github.com/tlolabs/yacht#using-yacht")!)
+                Link("Privacy Policy", destination: URL(string: "https://github.com/tlolabs/yacht/blob/main/PRIVACY.md")!)
                 Link("YACHT Releases", destination: URL(string: "https://github.com/tlolabs/yacht/releases")!)
             }
         }

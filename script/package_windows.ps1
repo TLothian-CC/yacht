@@ -34,7 +34,7 @@ if(!$crtDir){throw "MSVC $Architecture redistributable directory not found under
 Copy-Item "target/$triple/release/yacht_ffi.dll" $publish
 Copy-Item "target/$triple/release/yacht-update.exe","target/$triple/release/yacht.exe",LICENSE,README.md,THIRD_PARTY_NOTICES.md,PRIVACY.md,'docs/DEPENDENCIES.md' $publish
 Copy-Item LICENSE-NOTICE.md $publish
-python script/collect_qt_notices.py $publish --rid "win-$Architecture"
+python script/collect_qt_notices.py $publish --rid "win-$Architecture" --qt-version-file "build/qt-$Architecture/qt-version.txt"
 if($LASTEXITCODE){throw 'Windows third-party notice collection failed'}
 python script/check_windows_runtime.py $publish --arch $Architecture --compiler-runtime-source $crtDir.FullName
 if($LASTEXITCODE){throw 'Windows native runtime dependency audit failed'}

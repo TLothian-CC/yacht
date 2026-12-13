@@ -8,6 +8,7 @@ set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTORCC ON)
 
 find_package(Qt6 REQUIRED COMPONENTS Core Gui Widgets Network Test)
+file(WRITE "${CMAKE_CURRENT_BINARY_DIR}/qt-version.txt" "${Qt6_VERSION}\n")
 
 set(YACHT_ROOT "${CMAKE_CURRENT_SOURCE_DIR}/../..")
 

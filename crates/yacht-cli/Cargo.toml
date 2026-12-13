@@ -3,8 +3,8 @@ name = "yacht-cli"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+repository.workspace = true
 authors.workspace = true
-homepage.workspace = true
 description.workspace = true
 [[bin]]
 name = "yacht"
@@ -12,4 +12,4 @@ path = "src/main.rs"
 [dependencies]
 yacht-core = { path = "../yacht-core" }
 serde_json.workspace = true
-ctrlc = "3.5.2"
+ctrlc = "3.5.4"

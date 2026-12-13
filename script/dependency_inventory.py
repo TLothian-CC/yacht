@@ -15,22 +15,13 @@ SBOM_OUTPUT = ROOT / "docs/sbom.spdx.json"
 
 
 def get_cargo_license_map():
-    licenses = {}
-    try:
-        out = subprocess.check_output(
-            ["cargo", "metadata", "--format-version", "1"],
-            cwd=str(ROOT),
-            stderr=subprocess.DEVNULL,
-        )
-        meta = json.loads(out)
-        for pkg in meta.get("packages", []):
-            name = pkg.get("name")
-            ver = pkg.get("version")
-            lic = pkg.get("license") or "NOASSERTION"
-            licenses[(name, ver)] = lic
-    except Exception:
-        pass
-    return licenses
+    out = subprocess.check_output(
+        ["cargo", "metadata", "--locked", "--format-version", "1"], cwd=ROOT
+    )
+    return {
+        (pkg["name"], pkg["version"]): pkg.get("license") or "NOASSERTION"
+        for pkg in json.loads(out)["packages"]
+    }
 
 
 def cargo_packages(license_map):
@@ -41,7 +32,7 @@ def cargo_packages(license_map):
             continue
         name = fields["name"]
         version = fields["version"]
-        lic = license_map.get((name, version), "NOASSERTION")
+        lic = license_map[(name, version)]
         yield {
             "ecosystem": "cargo",
             "name": name,
@@ -137,7 +128,7 @@ def build_spdx_sbom(inventory):
         "documentNamespace": f"https://github.com/tlolabs/yacht/spdx/v{version}",
         "creationInfo": {
             "creators": ["Tool: tlo-labs-dependency-inventory/v1"],
-            "created": "2026-10-14T00:00:00Z",
+            "created": "2026-12-13T00:00:00Z",
         },
         "packages": spdx_packages,
         "relationships": relationships,

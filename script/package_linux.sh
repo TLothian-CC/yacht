@@ -13,7 +13,7 @@ cmake -S platform/qt -B build/qt-linux -DCMAKE_BUILD_TYPE=Release
 cmake --build build/qt-linux --target YachtApp
 cp build/qt-linux/YachtApp "$stage/usr/lib/yacht/"
 cp target/release/yacht-update target/release/libyacht_ffi.so "$stage/usr/lib/yacht/"
-python3 script/collect_qt_notices.py "$stage/usr/lib/yacht" --rid "linux-$label"
+python3 script/collect_qt_notices.py "$stage/usr/lib/yacht" --rid "linux-$label" --qt-version-file build/qt-linux/qt-version.txt
 cp target/release/yacht "$stage/usr/bin/"
 cat > "$stage/usr/bin/yacht-gui" <<'LAUNCH'
 #!/bin/sh

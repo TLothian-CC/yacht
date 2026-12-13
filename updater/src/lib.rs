@@ -247,13 +247,26 @@ pub fn verify_stream(mut input: impl Read, mut output: impl Write, asset: &Asset
     }
     Ok(())
 }
+// Keep the bundled WebPKI roots with reqwest 0.13 and its AWS-LC provider.
+// Configure this client only, without changing the process default.
+fn http_builder() -> Result<reqwest::blocking::ClientBuilder> {
+    let roots = rustls::RootCertStore::from_iter(webpki_roots::TLS_SERVER_ROOTS.iter().cloned());
+    let tls = rustls::ClientConfig::builder_with_provider(
+        rustls::crypto::aws_lc_rs::default_provider().into(),
+    )
+    .with_safe_default_protocol_versions()?
+    .with_root_certificates(roots)
+    .with_no_client_auth();
+    Ok(reqwest::blocking::Client::builder().tls_backend_preconfigured(tls))
+}
+
 pub struct Client {
     http: reqwest::blocking::Client,
 }
 impl Client {
     pub fn new() -> Result<Self> {
         Ok(Self {
-            http: reqwest::blocking::Client::builder()
+            http: http_builder()?
                 .https_only(true)
                 .redirect(reqwest::redirect::Policy::custom(|attempt| {
                     let allowed = matches!(

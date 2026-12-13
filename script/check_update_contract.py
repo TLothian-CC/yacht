@@ -16,8 +16,10 @@ info = plistlib.loads((r / "platform/macos/Support/Info.plist").read_bytes())
 require(info["CFBundleShortVersionString"] == info["CFBundleVersion"] == v, "macOS version drift")
 require(f"<Version>{v}</Version>" in (r / "platform/windows/Version.props").read_text(), "Windows version drift")
 require(f'version="{v}.0"' in (r / "platform/windows/app.manifest").read_text(), "Windows assembly version drift")
-for key in ["SURequireSignedFeed", "SUVerifyUpdateBeforeExtraction"]:
-    require(info[key] is True, key)
+for key in ["SURequireSignedFeed", "SUVerifyUpdateBeforeExtraction", "SURequireFeedBundleIdentifier"]:
+    require(info.get(key) is True, key)
+for key in ["SUAllowsPackageUpdates", "SUAllowsKeyRotationBeforeExtraction"]:
+    require(info.get(key) is False, key)
 require(info["SUSignedFeedFailureExpirationInterval"] == 0, 'Release requirement failed: info["SUSignedFeedFailureExpirationInterval"] == 0')
 require(info["SUEnableSystemProfiling"] is False, 'Release requirement failed: info["SUEnableSystemProfiling"] is False')
 trust = json.loads((r / "config/update-trust.json").read_text())

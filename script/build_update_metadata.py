@@ -4,10 +4,17 @@ Does not upload, mark latest, install, or claim native installation qualificatio
 """
 import argparse, datetime, hashlib, json, os, plistlib, shutil, subprocess, tempfile, tomllib
 from pathlib import Path
+from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1]
 def run(*args, **kw):
     return subprocess.run([str(a) for a in args], check=True, **kw)
+
+def check_appcast_identity(feed, application_id):
+    namespace = {"sparkle": "http://www.andymatuschak.org/xml-namespaces/sparkle"}
+    identifiers = ElementTree.parse(feed).findall("./channel/sparkle:bundleIdentifier", namespace)
+    if len(identifiers) != 1 or (identifiers[0].text or "").strip() != application_id:
+        raise SystemExit("Signed Sparkle feed must identify only this application")
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
@@ -53,6 +60,7 @@ def main():
             if not feed.is_file():
                 raise SystemExit("Sparkle feed filename mismatch; check SUFeedURL in packaged app")
             run(a.sparkle_tools / "sign_update", "--verify", "--ed-key-file", "-", feed, input=key+"\n", text=True)
+            check_appcast_identity(feed, trust["application_id"])
             shutil.copy2(feed, assets / feed.name)
         spec = stage / "manifest.json"
         spec.write_text(json.dumps(manifest))

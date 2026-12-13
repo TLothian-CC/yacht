@@ -1,9 +1,17 @@
+import subprocess
 import unittest
+from unittest.mock import patch
 
-from dependency_inventory import build_spdx_sbom
+from dependency_inventory import build_spdx_sbom, get_cargo_license_map
 
 
 class SpdxRegistryMetadataTests(unittest.TestCase):
+    def test_metadata_failure_cannot_replace_the_license_inventory(self):
+        with patch("subprocess.check_output", side_effect=subprocess.CalledProcessError(1, "cargo")) as run:
+            with self.assertRaises(subprocess.CalledProcessError):
+                get_cargo_license_map()
+            self.assertIn("--locked", run.call_args.args[0])
+
     def test_cargo_download_uri_and_legacy_license(self):
         inventory = {"packages": [{
             "ecosystem": "cargo",
