@@ -42,7 +42,8 @@ def verify_bundle(app, trust, version, arch):
                    'and certificate 1[field.1.2.840.113635.100.6.2.6] exists '
                    'and certificate leaf[field.1.2.840.113635.100.6.1.13] exists '
                    f'and certificate leaf[subject.OU] = "{trust["macos_team_id"]}"')
-    run("codesign", "--verify", "--deep", "--strict", "-R", requirement, app)
+    # codesign interprets a requirement without the leading '=' as a file path.
+    run("codesign", "--verify", "--deep", "--strict", "-R", "=" + requirement, app)
     signature = run("codesign", "-dv", "--verbose=4", app).stderr
     require(f'TeamIdentifier={trust["macos_team_id"]}' in signature.splitlines(), "Team mismatch")
     require(re.search(r"flags=0x[0-9a-fA-F]+\([^\n)]*\bruntime\b[^\n)]*\)", signature), "Hardened runtime missing")

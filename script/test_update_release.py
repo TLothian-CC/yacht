@@ -76,7 +76,12 @@ class MacPackageTests(unittest.TestCase):
 
     def test_valid_package_requires_native_tools(self):
         commands = self.verify()
-        self.assertTrue(any("-R" in call.args and "certificate leaf" in " ".join(map(str, call.args)) for call in commands.call_args_list))
+        checks = [call.args for call in commands.call_args_list if "-R" in call.args]
+        self.assertEqual(len(checks), 1)
+        requirement = checks[0][checks[0].index("-R") + 1]
+        self.assertTrue(requirement.startswith('=anchor apple generic and identifier "com.tlolabs.yacht"'))
+        self.assertIn('certificate leaf[subject.OU] = "VR64M92P2M"', requirement)
+        self.assertIn("certificate leaf[field.1.2.840.113635.100.6.1.13] exists", requirement)
         self.assertTrue(any(call.args[:3] == ("xcrun", "stapler", "validate") for call in commands.call_args_list))
         self.assertTrue(any(call.args[0] == "spctl" for call in commands.call_args_list))
 
